@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>食べるエステ | 間食が、エステ時間に。</title>
+  <meta name="description" content="食べるエステは、厳選された乾燥野菜で間食をエステ時間に変える新習慣。噛むほどキレイに、食べるほど整う。サブスクで届く美容おやつ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ========== A/Bテスト切り替えUI（テスト用） ========== -->
+  <div id="ab-switch">
+    <span>A/Bテスト確認：</span>
+    <button class="ab-btn active" data-variant="A">A版（美容訴求）</button>
+    <button class="ab-btn" data-variant="B">B版（健康訴求）</button>
+  </div>
+
+  <!-- ========== ヘッダー ========== -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-main">食べるエステ</span>
+        <span class="logo-sub">TABERU ESTHE</span>
+      </div>
+      <nav class="header-nav">
+        <a href="#concept">コンセプト</a>
+        <a href="#products">商品一覧</a>
+        <a href="#plan">プラン</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#cta-final" class="header-cta-btn">今すぐ始める</a>
+    </div>
+  </header>
+
+  <!-- ========== ファーストビュー ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content">
+      <!-- A版: 美容訴求 -->
+      <div class="variant variant-a">
+        <p class="hero-label">新しい美容習慣</p>
+        <h1 class="hero-title">
+          間食が、<br><em>エステ時間</em>に。
+        </h1>
+        <p class="hero-subtitle">
+          噛むたびに、キレイが目覚める。<br>
+          厳選オーガニック乾燥野菜で叶える、<br class="sp-only">内側からの美しさ。
+        </p>
+        <div class="hero-cta">
+          <a href="#cta-final" class="btn btn-primary btn-lg">
+            <span class="btn-label">初回限定 62%OFF</span>
+            まずは試してみる
+          </a>
+          <p class="hero-note">※ 初回1,980円（税込）送料無料 / いつでも解約OK</p>
+        </div>
+      </div>
+      <!-- B版: 健康訴求 -->
+      <div class="variant variant-b" style="display:none;">
+        <p class="hero-label">罪悪感ゼロの新習慣</p>
+        <h1 class="hero-title">
+          おやつを変えたら、<br><em>カラダが変わった。</em>
+        </h1>
+        <p class="hero-subtitle">
+          サプリより自然に、お菓子より賢く。<br>
+          噛んで整える、乾燥野菜の<br class="sp-only">ヘルシースナック。
+        </p>
+        <div class="hero-cta">
+          <a href="#cta-final" class="btn btn-primary btn-lg">
+            <span class="btn-label">初回限定 62%OFF</span>
+            カラダが変わる体験を始める
+          </a>
+          <p class="hero-note">※ 初回1,980円（税込）送料無料 / いつでも解約OK</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="image2.png" alt="食べるエステ - KAMU RESET 商品イメージ" class="hero-product-img">
+      <div class="hero-float-badges">
+        <span class="badge badge-organic">100% 国産野菜</span>
+        <span class="badge badge-additive">無添加・無着色</span>
+        <span class="badge badge-calorie">1袋 約60kcal</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 実績バー ========== -->
+  <section class="social-proof">
+    <div class="container">
+      <div class="proof-items">
+        <div class="proof-item">
+          <span class="proof-number">累計<strong>50,000</strong>袋</span>
+          <span class="proof-text">突破</span>
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <span class="proof-number">満足度<strong>96.2</strong>%</span>
+          <span class="proof-text">※自社調べ</span>
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <span class="proof-number">継続率<strong>89</strong>%</span>
+          <span class="proof-text">3ヶ月目以降</span>
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <span class="proof-number">SNSで<strong>話題</strong></span>
+          <span class="proof-text">#食べるエステ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ライフスタイルビジュアル帯 ========== -->
+  <section class="lifestyle-strip">
+    <div class="strip-inner">
+      <!-- 1セット目 -->
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop" alt="新鮮な野菜サラダ">
+        <span>野菜のチカラ</span>
+      </div>
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=300&fit=crop" alt="美しい女性の横顔">
+        <span>内側からの美しさ</span>
+      </div>
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400&h=300&fit=crop" alt="ヘルシーフード">
+        <span>罪悪感ゼロ</span>
+      </div>
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" alt="ヨガをする女性">
+        <span>美しいカラダへ</span>
+      </div>
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=400&h=300&fit=crop" alt="グリーンスムージーと果物">
+        <span>自然の恵み</span>
+      </div>
+      <!-- 2セット目（ループ用複製） -->
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop" alt="新鮮な野菜サラダ">
+        <span>野菜のチカラ</span>
+      </div>
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=300&fit=crop" alt="美しい女性の横顔">
+        <span>内側からの美しさ</span>
+      </div>
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400&h=300&fit=crop" alt="ヘルシーフード">
+        <span>罪悪感ゼロ</span>
+      </div>
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" alt="ヨガをする女性">
+        <span>美しいカラダへ</span>
+      </div>
+      <div class="strip-item">
+        <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=400&h=300&fit=crop" alt="グリーンスムージーと果物">
+        <span>自然の恵み</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 悩み共感セクション ========== -->
+  <section class="pain-section" id="pain">
+    <div class="container">
+      <!-- A版 -->
+      <div class="variant variant-a">
+        <h2 class="section-title">こんなお悩み、<br class="sp-only">ありませんか？</h2>
+        <div class="pain-grid">
+          <div class="pain-card">
+            <div class="pain-icon">😩</div>
+            <p>エステに通いたいけど、<br>時間もお金も足りない…</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-icon">🍫</div>
+            <p>仕事中の間食がやめられず、<br>肌荒れが気になる</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-icon">💊</div>
+            <p>サプリを何種類も飲んでるけど、<br>効果を実感できない</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-icon">😔</div>
+            <p>食事制限はストレス…<br>我慢しないキレイが欲しい</p>
+          </div>
+        </div>
+        <p class="pain-answer">その悩み、<em>「噛む」だけ</em>で解決するかもしれません。</p>
+      </div>
+      <!-- B版 -->
+      <div class="variant variant-b" style="display:none;">
+        <h2 class="section-title">今のおやつ、<br class="sp-only">本当に大丈夫？</h2>
+        <div class="pain-grid">
+          <div class="pain-card">
+            <div class="pain-icon">🍪</div>
+            <p>気づけば毎日コンビニスイーツ…<br>体重が右肩上がり</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-icon">😫</div>
+            <p>午後3時の眠気と空腹、<br>甘いもので誤魔化す日々</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-icon">💊</div>
+            <p>腸活サプリを試したけど、<br>お腹の調子が安定しない</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-icon">😤</div>
+            <p>ダイエット中のおやつ禁止が<br>一番のストレス</p>
+          </div>
+        </div>
+        <p class="pain-answer">答えはシンプル。<em>おやつを「変える」</em>だけ。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 解決提案ビジュアル（商品画像大きく） ========== -->
+  <section class="solution-visual">
+    <div class="container">
+      <div class="solution-inner">
+        <div class="solution-img">
+          <img src="image1.png" alt="食べるエステ - 商品パッケージ・個包装・BOX" class="solution-product-img">
+        </div>
+        <div class="solution-text">
+          <p class="section-label">SOLUTION</p>
+          <h2 class="section-title-left">だから私は、<br>間食を<em>変えた。</em></h2>
+          <p class="solution-lead">
+            高級エステに通わなくても、<br>
+            毎日の「間食」をちょっと変えるだけ。<br><br>
+            <strong>KAMU RESET</strong>は、厳選された国産野菜を<br>
+            独自の低温乾燥製法でサクッと仕上げた<br>
+            新しい美容おやつです。
+          </p>
+          <div class="solution-points">
+            <div class="sol-point">
+              <span class="sol-check">✓</span>
+              <span>食物繊維 2.6g（レタス約1個分）</span>
+            </div>
+            <div class="sol-point">
+              <span class="sol-check">✓</span>
+              <span>約60kcal ＆ 低糖質</span>
+            </div>
+            <div class="sol-point">
+              <span class="sol-check">✓</span>
+              <span>無添加・国産野菜100%</span>
+            </div>
+            <div class="sol-point">
+              <span class="sol-check">✓</span>
+              <span>持ち運べる個包装タイプ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== コンセプトセクション ========== -->
+  <section class="concept-section" id="concept">
+    <div class="container">
+      <div class="concept-header">
+        <p class="section-label">CONCEPT</p>
+        <!-- A版 -->
+        <div class="variant variant-a">
+          <h2 class="section-title">食べるエステという<br>新しい美容習慣</h2>
+        </div>
+        <!-- B版 -->
+        <div class="variant variant-b" style="display:none;">
+          <h2 class="section-title">おやつを変えるだけで<br>カラダが整う新常識</h2>
+        </div>
+      </div>
+
+      <div class="concept-features">
+        <div class="feature-card">
+          <div class="feature-number">01</div>
+          <div class="feature-img-wrap">
+            <img src="https://images.unsplash.com/photo-1557844352-761f2565b576?w=400&h=260&fit=crop" alt="新鮮な国産野菜" class="feature-img">
+          </div>
+          <h3>厳選された国産オーガニック野菜</h3>
+          <p>契約農家から届く旬の国産野菜を、栄養を逃さない独自の低温乾燥製法で仕上げました。素材そのものの甘みと旨みが凝縮されています。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-number">02</div>
+          <div class="feature-img-wrap">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=400&h=260&fit=crop" alt="ナチュラルフード" class="feature-img">
+          </div>
+          <h3>無添加・無着色・砂糖不使用</h3>
+          <p>余計なものは一切加えません。野菜本来の味わいをそのままお届け。だから毎日安心して食べられる、本当のクリーンスナックです。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-number">03</div>
+          <div class="feature-img-wrap">
+            <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=400&h=260&fit=crop" alt="届く喜び" class="feature-img">
+          </div>
+          <h3>ポストに届くサブスク</h3>
+          <p>月に1回、あなた専用のBOXがポストに届きます。買い忘れの心配なし。いつでもプラン変更・スキップ・解約OK。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 美容ビジュアルバナー ========== -->
+  <section class="beauty-banner">
+    <div class="beauty-banner-overlay"></div>
+    <div class="beauty-banner-content">
+      <p class="beauty-banner-label">BEAUTY FROM INSIDE</p>
+      <h2>噛むほどに、美しく。<br>食べるほどに、整う。</h2>
+      <p>内側からのケアが、最高のエステになる。</p>
+    </div>
+  </section>
+
+  <!-- ========== 咀嚼の科学セクション ========== -->
+  <section class="chewing-section" id="chewing">
+    <div class="container">
+      <p class="section-label">THE SCIENCE OF CHEWING</p>
+      <h2 class="section-title">なぜ「噛む」ことが<br>大切なのか</h2>
+      <p class="section-desc">現代人の咀嚼回数は、戦前と比べて約半分に減少。<br>「噛む」ことを取り戻すだけで、驚くほどカラダが変わります。</p>
+
+      <div class="chewing-grid">
+        <div class="chewing-card">
+          <div class="chewing-icon">🧠</div>
+          <h3>満腹中枢を刺激</h3>
+          <p>よく噛むことでヒスタミンが分泌され、少量でも満足感が得られます。食べ過ぎ防止に直結。</p>
+          <div class="chewing-stat">
+            <span class="stat-number">30回</span>
+            <span class="stat-label">噛むだけで食事量<strong>-20%</strong></span>
+          </div>
+        </div>
+        <div class="chewing-card">
+          <div class="chewing-icon">💆‍♀️</div>
+          <h3>小顔効果・表情筋UP</h3>
+          <p>咀嚼は顔の筋肉を使う最高のエクササイズ。フェイスラインがシャープになり、表情も豊かに。</p>
+          <div class="chewing-stat">
+            <span class="stat-number">70種</span>
+            <span class="stat-label">以上の顔の筋肉を刺激</span>
+          </div>
+        </div>
+        <div class="chewing-card">
+          <div class="chewing-icon">🔥</div>
+          <h3>代謝UP（DIT効果）</h3>
+          <p>咀嚼で食事誘発性熱産生（DIT）が高まり、同じ食事でもエネルギー消費量がアップ。</p>
+          <div class="chewing-stat">
+            <span class="stat-number">+15%</span>
+            <span class="stat-label">エネルギー消費量UP</span>
+          </div>
+        </div>
+        <div class="chewing-card">
+          <div class="chewing-icon">😌</div>
+          <h3>セロトニン分泌</h3>
+          <p>リズミカルな咀嚼運動は「幸せホルモン」セロトニンの分泌を促し、ストレスを軽減。</p>
+          <div class="chewing-stat">
+            <span class="stat-number">5分</span>
+            <span class="stat-label">の咀嚼でリラックス効果</span>
+          </div>
+        </div>
+        <div class="chewing-card">
+          <div class="chewing-icon">🫁</div>
+          <h3>腸内環境を整える</h3>
+          <p>よく噛むことで消化酵素が十分に分泌され、腸での栄養吸収が向上。食物繊維との相乗効果で腸活に。</p>
+          <div class="chewing-stat">
+            <span class="stat-number">2倍</span>
+            <span class="stat-label">消化吸収効率がUP</span>
+          </div>
+        </div>
+        <div class="chewing-card">
+          <div class="chewing-icon">🦷</div>
+          <h3>唾液分泌で口腔ケア</h3>
+          <p>唾液には抗菌作用や再石灰化を促す成分が含まれ、虫歯予防や口臭対策にも効果的。</p>
+          <div class="chewing-stat">
+            <span class="stat-number">1.5L</span>
+            <span class="stat-label">理想的な一日の唾液量</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="chewing-comparison">
+        <div class="compare-item compare-before">
+          <h4>一般的なおやつ</h4>
+          <p class="compare-chew">平均咀嚼回数：<strong>10〜15回</strong></p>
+          <ul>
+            <li>すぐ飲み込める柔らかさ</li>
+            <li>高糖質・高脂質</li>
+            <li>血糖値が急上昇→急降下</li>
+          </ul>
+        </div>
+        <div class="compare-arrow">→</div>
+        <div class="compare-item compare-after">
+          <h4>食べるエステ</h4>
+          <p class="compare-chew">平均咀嚼回数：<strong>30〜50回</strong></p>
+          <ul>
+            <li>しっかり噛める心地よい食感</li>
+            <li>低糖質・食物繊維たっぷり</li>
+            <li>血糖値がゆるやかに安定</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ダイエット・ビューティーセクション（画像大きく） ========== -->
+  <section class="diet-beauty-section">
+    <div class="diet-beauty-grid">
+      <div class="db-card">
+        <img src="https://images.unsplash.com/photo-1522898467493-49726bf28798?w=600&h=400&fit=crop" alt="スリムなウエスト">
+        <div class="db-card-overlay">
+          <h3>太らないおやつ</h3>
+          <p>1袋約60kcal。ダイエット中でも安心して食べられる、罪悪感ゼロのスナック。</p>
+        </div>
+      </div>
+      <div class="db-card">
+        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&h=400&fit=crop" alt="美しい肌の女性">
+        <div class="db-card-overlay">
+          <h3>腸が整えば、肌が変わる</h3>
+          <p>食物繊維で腸内フローラを活性化。内側からのケアで、透明感のある肌へ。</p>
+        </div>
+      </div>
+      <div class="db-card">
+        <img src="https://images.unsplash.com/photo-1607962837359-5e7e89f86776?w=600&h=400&fit=crop" alt="フレッシュな野菜">
+        <div class="db-card-overlay">
+          <h3>サプリより、自然に</h3>
+          <p>合成成分ではなく、野菜そのものの栄養を丸ごと。食べ物で摂るから、カラダが喜ぶ。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 腸活・美容効果タイムライン ========== -->
+  <section class="benefits-section" id="benefits">
+    <div class="container">
+      <p class="section-label">BENEFITS</p>
+      <!-- A版 -->
+      <div class="variant variant-a">
+        <h2 class="section-title">食べるだけで叶う<br>5つの美容効果</h2>
+      </div>
+      <!-- B版 -->
+      <div class="variant variant-b" style="display:none;">
+        <h2 class="section-title">おやつを変えると<br>こんなにカラダが変わる</h2>
+      </div>
+
+      <div class="benefits-timeline">
+        <div class="benefit-step">
+          <div class="step-marker">
+            <span>1</span>
+            <span class="step-period">1週目〜</span>
+          </div>
+          <div class="step-content">
+            <h3>お通じ改善</h3>
+            <p>豊富な食物繊維が腸内の善玉菌のエサになり、腸内フローラが活性化。自然なリズムが整い始めます。</p>
+          </div>
+        </div>
+        <div class="benefit-step">
+          <div class="step-marker">
+            <span>2</span>
+            <span class="step-period">2週目〜</span>
+          </div>
+          <div class="step-content">
+            <h3>間食量が自然と減る</h3>
+            <p>咀嚼による満腹感で、無駄な間食が激減。カロリー摂取量が自然とコントロールされます。</p>
+          </div>
+        </div>
+        <div class="benefit-step">
+          <div class="step-marker">
+            <span>3</span>
+            <span class="step-period">1ヶ月〜</span>
+          </div>
+          <div class="step-content">
+            <h3>肌のトーンアップ</h3>
+            <p>腸内環境の改善に伴い、肌荒れが減少。ビタミン・ミネラルの継続摂取で、肌に透明感が。</p>
+          </div>
+        </div>
+        <div class="benefit-step">
+          <div class="step-marker">
+            <span>4</span>
+            <span class="step-period">2ヶ月〜</span>
+          </div>
+          <div class="step-content">
+            <h3>フェイスラインすっきり</h3>
+            <p>毎日の咀嚼習慣で表情筋が鍛えられ、フェイスラインが引き締まってきます。</p>
+          </div>
+        </div>
+        <div class="benefit-step">
+          <div class="step-marker">
+            <span>5</span>
+            <span class="step-period">3ヶ月〜</span>
+          </div>
+          <div class="step-content">
+            <h3>体質が変わる</h3>
+            <p>代謝UP＋腸活＋食習慣の改善が定着。太りにくく、肌も体調も安定した「整う体質」へ。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 中間CTA -->
+      <div class="mid-cta">
+        <a href="#cta-final" class="btn btn-primary btn-lg">まずは1ヶ月、試してみる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 商品ラインナップ ========== -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <p class="section-label">LINEUP</p>
+      <h2 class="section-title">バッグに入る、美容おやつ。</h2>
+      <p class="section-desc">サクッと軽やか、野菜のうまみがぎゅっと詰まった<br class="sp-only">個包装タイプ。</p>
+
+      <!-- 商品画像を大きく見せる -->
+      <div class="product-hero-img">
+        <img src="image1.png" alt="食べるエステ 全商品ラインナップ - パッケージ・個包装・BOX" class="product-main-img">
+      </div>
+
+      <div class="product-feature-list">
+        <div class="pf-item">
+          <div class="pf-icon">🥕</div>
+          <div class="pf-text">
+            <h3>RESET MIX 和だしソルト</h3>
+            <p>れんこん・にんじん・ブロッコリーなどの国産野菜を、和だし風味でサクッと仕上げ。素材の甘みと旨みが凝縮された、飽きのこない定番フレーバー。</p>
+            <div class="product-tags">
+              <span class="tag">食物繊維2.6g</span>
+              <span class="tag">約60kcal</span>
+              <span class="tag">持ち運びOK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-specs">
+        <div class="spec-item">
+          <span class="spec-value">約60<small>kcal</small></span>
+          <span class="spec-label">1袋あたり</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-value">2.6<small>g</small></span>
+          <span class="spec-label">食物繊維</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-value">0<small>種</small></span>
+          <span class="spec-label">添加物</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-value">100<small>%</small></span>
+          <span class="spec-label">国産野菜</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== vs 比較セクション ========== -->
+  <section class="comparison-section">
+    <div class="container">
+      <h2 class="section-title">サプリ・お菓子と比べてみました</h2>
+      <div class="comparison-table-wrap">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th class="highlight-col">食べるエステ</th>
+              <th>サプリメント</th>
+              <th>市販のおやつ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="row-label">満足感</td>
+              <td class="highlight-col"><span class="circle-good">◎</span> 噛んで満足</td>
+              <td><span class="circle-bad">△</span> 飲むだけ</td>
+              <td><span class="circle-ok">○</span> 一時的</td>
+            </tr>
+            <tr>
+              <td class="row-label">カロリー</td>
+              <td class="highlight-col"><span class="circle-good">◎</span> 約60kcal</td>
+              <td><span class="circle-good">◎</span> ほぼ0</td>
+              <td><span class="circle-bad">△</span> 200-400kcal</td>
+            </tr>
+            <tr>
+              <td class="row-label">栄養素</td>
+              <td class="highlight-col"><span class="circle-good">◎</span> 天然ビタミン・食物繊維</td>
+              <td><span class="circle-ok">○</span> 合成成分</td>
+              <td><span class="circle-bad">△</span> 糖質・脂質中心</td>
+            </tr>
+            <tr>
+              <td class="row-label">腸活効果</td>
+              <td class="highlight-col"><span class="circle-good">◎</span> 食物繊維+咀嚼</td>
+              <td><span class="circle-ok">○</span> 種類による</td>
+              <td><span class="circle-bad">✕</span> 腸に負担</td>
+            </tr>
+            <tr>
+              <td class="row-label">続けやすさ</td>
+              <td class="highlight-col"><span class="circle-good">◎</span> 美味しい＋習慣化</td>
+              <td><span class="circle-bad">△</span> 忘れがち</td>
+              <td><span class="circle-ok">○</span> 罪悪感あり</td>
+            </tr>
+            <tr>
+              <td class="row-label">月額コスト</td>
+              <td class="highlight-col"><span class="circle-good">◎</span> 3,980円〜</td>
+              <td><span class="circle-ok">○</span> 3,000-8,000円</td>
+              <td><span class="circle-ok">○</span> 3,000-5,000円</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== インフルエンサー推薦 ========== -->
+  <section class="endorsement-section" id="endorsement">
+    <div class="container">
+      <p class="section-label">VOICE</p>
+      <h2 class="section-title">話題の方々も愛用中</h2>
+
+      <div class="endorsement-grid">
+        <div class="endorsement-card">
+          <div class="endorser-avatar">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&h=200&fit=crop&crop=face" alt="美容インフルエンサー" class="avatar-img">
+          </div>
+          <div class="endorser-info">
+            <p class="endorser-name">美容系インフルエンサー A さん</p>
+            <p class="endorser-title">Instagram フォロワー 32万人</p>
+          </div>
+          <blockquote>
+            「撮影の合間にポリポリ食べてます。小腹が満たされるのに罪悪感ゼロ！肌の調子も上がってきて、もうチョコには戻れない（笑）」
+          </blockquote>
+        </div>
+
+        <div class="endorsement-card">
+          <div class="endorser-avatar">
+            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=200&h=200&fit=crop&crop=face" alt="プロアスリート" class="avatar-img">
+          </div>
+          <div class="endorser-info">
+            <p class="endorser-name">プロアスリート B さん</p>
+            <p class="endorser-title">マラソン日本代表候補</p>
+          </div>
+          <blockquote>
+            「減量期のおやつとして最高。しっかり噛めるから満足感がすごい。自然な甘みで栄養も摂れるし、トレーニング後のリカバリーにも取り入れています。」
+          </blockquote>
+        </div>
+
+        <div class="endorsement-card">
+          <div class="endorser-avatar">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&h=200&fit=crop&crop=face" alt="管理栄養士" class="avatar-img">
+          </div>
+          <div class="endorser-info">
+            <p class="endorser-name">管理栄養士 C さん</p>
+            <p class="endorser-title">腸活専門・著書累計10万部</p>
+          </div>
+          <blockquote>
+            「咀嚼と食物繊維のダブル効果で腸内環境が整うのは栄養学的にも理にかなっています。サプリではなく"食べ物"で栄養を摂ることの大切さを実感できる商品です。」
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="sns-banner">
+        <p class="sns-text">SNSで <strong>#食べるエステ</strong> をチェック</p>
+        <div class="sns-icons">
+          <a href="#" class="sns-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="sns-icon" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="sns-icon" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.75a8.18 8.18 0 004.77 1.52V6.84a4.84 4.84 0 01-1-.15z"/></svg>
+          </a>
+          <a href="#" class="sns-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ユーザーレビュー ========== -->
+  <section class="reviews-section">
+    <div class="container">
+      <h2 class="section-title">お客様の声</h2>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">「3週間で間食の量が半分に。肌の調子が明らかに良くなり、ファンデが薄くなりました！」</p>
+          <p class="reviewer">32歳・会社員</p>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">「子育て中のおやつに最適。子どもと一緒に食べても安心な材料だけだから嬉しい。」</p>
+          <p class="reviewer">28歳・主婦</p>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-text">「最初は物足りなかったけど、1週間で慣れたら甘いお菓子が逆に甘すぎて食べられなくなりました。」</p>
+          <p class="reviewer">35歳・自営業</p>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">「便秘に10年悩んでいたのに、食べ始めて2週間でスッキリ。サプリよりも断然効果を実感！」</p>
+          <p class="reviewer">41歳・看護師</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== サブスクプラン ========== -->
+  <section class="plan-section" id="plan">
+    <div class="container">
+      <p class="section-label">PLAN</p>
+      <h2 class="section-title">あなたに合ったプランを選ぶ</h2>
+      <p class="section-desc">全プラン送料無料・いつでも解約OK</p>
+
+      <div class="plan-grid">
+        <div class="plan-card">
+          <div class="plan-header">
+            <h3>お試しプラン</h3>
+            <p class="plan-desc">まずは気軽に試したい方へ</p>
+          </div>
+          <div class="plan-body">
+            <div class="plan-price">
+              <span class="price-original">¥2,480</span>
+              <span class="price-current">¥<strong>1,980</strong></span>
+              <span class="price-period">/月（税込）</span>
+            </div>
+            <ul class="plan-features">
+              <li>RESET MIX × 10袋</li>
+              <li>送料無料</li>
+              <li>初回限定価格</li>
+            </ul>
+            <a href="#cta-final" class="btn btn-outline">このプランで始める</a>
+          </div>
+        </div>
+
+        <div class="plan-card plan-popular">
+          <div class="plan-ribbon">一番人気</div>
+          <div class="plan-header">
+            <h3>スタンダードプラン</h3>
+            <p class="plan-desc">毎日の習慣にしたい方へ</p>
+          </div>
+          <div class="plan-body">
+            <div class="plan-price">
+              <span class="price-original">¥5,280</span>
+              <span class="price-current">¥<strong>3,980</strong></span>
+              <span class="price-period">/月（税込）</span>
+            </div>
+            <ul class="plan-features">
+              <li>RESET MIX × 30袋（1日1袋）</li>
+              <li>送料無料</li>
+              <li>オリジナルポーチ付き</li>
+              <li>いつでも解約OK</li>
+            </ul>
+            <a href="#cta-final" class="btn btn-primary">このプランで始める</a>
+          </div>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-header">
+            <h3>プレミアムプラン</h3>
+            <p class="plan-desc">本気で変わりたい方へ</p>
+          </div>
+          <div class="plan-body">
+            <div class="plan-price">
+              <span class="price-original">¥7,980</span>
+              <span class="price-current">¥<strong>5,980</strong></span>
+              <span class="price-period">/月（税込）</span>
+            </div>
+            <ul class="plan-features">
+              <li>RESET MIX × 30袋 + 限定フレーバー</li>
+              <li>送料無料</li>
+              <li>管理栄養士LINE相談</li>
+              <li>オリジナルBOX</li>
+            </ul>
+            <a href="#cta-final" class="btn btn-outline">このプランで始める</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <h2 class="section-title">よくあるご質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>どんな野菜が入っていますか？</summary>
+          <p>れんこん、にんじん、ブロッコリー、さつまいもなど、すべて国産の厳選野菜を使用しています。季節に応じて旬の野菜が変わることがあります。</p>
+        </details>
+        <details class="faq-item">
+          <summary>添加物は入っていますか？</summary>
+          <p>一切入っていません。保存料・着色料・香料・砂糖すべて不使用。野菜を低温でじっくり乾燥させただけの、完全無添加スナックです。</p>
+        </details>
+        <details class="faq-item">
+          <summary>1袋のカロリーはどれくらいですか？</summary>
+          <p>1袋あたり約60kcalです。一般的なクッキー1枚（約50kcal）と同程度ですが、食物繊維2.6gを含み栄養価は格段に優れています。</p>
+        </details>
+        <details class="faq-item">
+          <summary>解約はいつでもできますか？</summary>
+          <p>はい、回数の縛りは一切ありません。マイページから次回お届け日の5日前までに手続きいただければ、いつでも解約・スキップ・プラン変更が可能です。</p>
+        </details>
+        <details class="faq-item">
+          <summary>アレルギーが心配です。</summary>
+          <p>特定原材料7品目は使用していません。ただし、製造工場では大豆を取り扱っております。個別のアレルギーについてはお問い合わせください。</p>
+        </details>
+        <details class="faq-item">
+          <summary>子どもでも食べられますか？</summary>
+          <p>はい、お子様にも安心してお召し上がりいただけます。完全無添加で素材の味だけなので、お子様の味覚教育にもおすすめです。ただし、乾燥野菜は硬めの食感のため、小さなお子様には小さく割ってからお与えください。</p>
+        </details>
+        <details class="faq-item">
+          <summary>どれくらいで届きますか？</summary>
+          <p>ご注文後3〜5営業日でポスト投函にてお届けします。ポストに届くサイズなので、不在時でもお受け取りいただけます。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 最終CTA ========== -->
+  <section class="cta-section" id="cta-final">
+    <div class="container">
+      <div class="cta-content">
+        <!-- A版 -->
+        <div class="variant variant-a">
+          <h2 class="cta-title">今日から、<br>間食が、エステになる。</h2>
+          <p class="cta-subtitle">あなたのキレイは、毎日の「噛む」から始まる。</p>
+        </div>
+        <!-- B版 -->
+        <div class="variant variant-b" style="display:none;">
+          <h2 class="cta-title">おやつを変える。<br>それだけで、カラダが変わる。</h2>
+          <p class="cta-subtitle">まずは1ヶ月、あなたのカラダで実感してください。</p>
+        </div>
+
+        <div class="cta-product-img">
+          <img src="image2.png" alt="食べるエステ商品" class="cta-img">
+        </div>
+
+        <div class="cta-offer">
+          <div class="offer-badge">初回限定キャンペーン</div>
+          <div class="offer-price">
+            <span class="offer-original">通常価格 ¥5,280</span>
+            <span class="offer-arrow">→</span>
+            <span class="offer-special">初回 <strong>¥1,980</strong><small>（税込）</small></span>
+          </div>
+          <p class="offer-discount">62%OFF + 送料無料</p>
+          <ul class="offer-benefits">
+            <li>✓ RESET MIX お試しセット</li>
+            <li>✓ 送料無料</li>
+            <li>✓ いつでも解約OK（回数縛りなし）</li>
+            <li>✓ 30日間全額返金保証</li>
+          </ul>
+        </div>
+
+        <a href="#" class="btn btn-primary btn-xl cta-btn">
+          初回62%OFFで始める
+        </a>
+        <p class="cta-note">※ クレジットカード・Amazon Pay対応 / 2回目以降は¥3,980（税込）</p>
+
+        <div class="cta-urgency">
+          <p>先着500名限定・毎月末締切</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <span class="logo-main">食べるエステ</span>
+        <span class="logo-sub">TABERU ESTHE</span>
+      </div>
+      <div class="footer-links">
+        <a href="#">会社概要</a>
+        <a href="#">特定商取引法に基づく表記</a>
+        <a href="#">プライバシーポリシー</a>
+        <a href="#">お問い合わせ</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 食べるエステ All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
